@@ -2,6 +2,8 @@
 
 A Python-based SCPI client and controller for high-precision translation stages via the PYNQ board. This library serves as a replacement for the university-provided MATLAB stepper motor package. 
 
+By checking the PYNQ Matlab Library's code it was found that Matlab communicates to the PYNQ Board via the SCPI protocol. Using Wireshark these messages were intercepted, analyzed. Using python's builtin socket library the same messages were sent by python.
+
 ---
 
 ### Course and License Information
@@ -124,4 +126,3 @@ print(f"Current position: {motor.get_position()} mm")
 # Clean up session and return board to local control
 motor.destroy()
 print("Session closed safely.")
-
